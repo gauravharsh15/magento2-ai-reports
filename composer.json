@@ -1,11 +1,39 @@
 {
     "name": "gauravharsh/module-ai-reports",
-    "description": "An AI-powered Natural Language to SQL reporting tool for Adobe Commerce.",
+    "description": "Free AI reporting tool for Magento 2 and Adobe Commerce: ask your store database questions in plain English from the admin. Read-only and audited.",
     "type": "magento2-module",
+    "keywords": [
+        "magento",
+        "magento2",
+        "magento-2",
+        "adobe-commerce",
+        "magento-extension",
+        "magento2-module",
+        "ai",
+        "ai-reporting",
+        "reporting",
+        "reports",
+        "natural-language",
+        "text-to-sql",
+        "sql",
+        "llm"
+    ],
+    "homepage": "https://gauravextensions.com",
     "license": [
         "OSL-3.0",
         "AFL-3.0"
     ],
+    "authors": [
+        {
+            "name": "Gaurav Harsh",
+            "homepage": "https://gauravextensions.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/gauravharsh15/magento2-ai-reports/issues",
+        "source": "https://github.com/gauravharsh15/magento2-ai-reports",
+        "docs": "https://github.com/gauravharsh15/magento2-ai-reports#readme"
+    },
     "require": {
         "php": "~8.2.0||~8.3.0",
         "magento/framework": "^103.0"
